@@ -11,7 +11,7 @@ Application & Data Analyst in Manchester. At work I build scheduled PySpark pipe
 **How I use AI**
 
 I build most of these projects with Claude Code as a pair programmer. I set the requirements and make the design calls; for the lakehouse they're written up as ADRs in `docs/decisions/`. The agent has to explain its choices, I review each change before it's committed, and tests and CI check the result.
-I've also built my own Claude Code setup: global instructions for my standards (uv, pytest, T-SQL style, Conventional Commits), guardrails such as never committing or pushing without my say-so, and a model matched to each type of task. I use ChatGPT and Grok for research and second opinions.
+I've also built my own Claude Code setup: global instructions for my standards (uv, pytest, T-SQL style, Conventional Commits), guardrails such as never committing or pushing without my say-so, and a model matched to each type of task. I also utilise industry leaders skills published to GitHub to improve output. I use ChatGPT and Grok for research and second opinions.
 
 **Work with:** Python · SQL (T-SQL) · PySpark · Microsoft Fabric · dbt · DuckDB · Dagster · Power BI · C# · Dynamics 365 / Dataverse · Azure DevOps · GitHub Actions
 **Working towards:** PL-300 · DP-700
